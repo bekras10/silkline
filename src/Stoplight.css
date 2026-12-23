@@ -1,0 +1,31 @@
+.stoplight {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 40px;
+  background: #1e1e1e;
+  border-radius: 8px;
+}
+
+.light {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  opacity: 0.4;
+}
+
+.light.on {
+  opacity: 1;
+}
+
+.red {
+  background: #ff3b30;
+}
+
+.yellow {
+  background: #ffcc00;
+}
+
+.green {
+  background: #34c759;
+}
